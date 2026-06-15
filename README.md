@@ -1,4 +1,4 @@
-# Hi, I'm John
+# Hi, I'm Johnathan
 
 I'm an aspiring cybersecurity professional bridging business and tech, with an MBA and hands on IT experience from my time in the Navy, including user account management, mobile device support, and ticketing. Always happy to connect with others on a similar journey, feel free to reach out.
 
