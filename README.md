@@ -37,6 +37,6 @@ I hold CompTIA A+ and ISC2 Certified in Cybersecurity (CC), and I'm currently wo
 ## Contact
 
 * GitHub: [@KuroJ07](https://github.com/KuroJ07)
-* LinkedIn: (https://www.linkedin.com/in/johnro7/)
+* LinkedIn: https://www.linkedin.com/in/johnro7/
 
 Thanks for stopping by! 🙂
